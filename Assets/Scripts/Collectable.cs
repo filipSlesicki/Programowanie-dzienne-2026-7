@@ -15,7 +15,5 @@ public class Collectable : MonoBehaviour
             //FindAnyObjectByType<PointsSpawner>().SpawnPoint();
             Destroy(gameObject);
         }
-
     }
-
 }
